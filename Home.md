@@ -6,4 +6,4 @@ Tsuki is a hobby kernel/operating system I started on June 2018, this repository
 
 ### Index
 
-- [Build script](Build script)
+- [Build script](Build-script)
