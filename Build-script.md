@@ -2,7 +2,7 @@
 
 <h3 align="center">Build script</h3>
 
-Tsuki doesn't use a build automation tool such as Make, instead a Python script is used for assembling, compiling and linking. The script is located at the root of the repository.
+Tsuki doesn't use a build automation tool such as Make, instead a Python 3.6+ script is used for assembling, compiling and linking. The script is located at the root of the repository.
 
 ### Syntax
 
