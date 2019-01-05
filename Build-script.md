@@ -23,7 +23,7 @@ A list of targets is shown if no arguments are passed to the script. If more tha
 
 ### Constants
 
-On top of the build script, there are multiple constants specifying what programs, flags and directories to use for the build process. These can't be modified at runtime, they must be changed directly by the source code. For example, to use NASM instead of YASM change:
+At the top of the build script, there are multiple constants specifying what programs, flags and directories to use for the build process. These can't be modified at runtime, they must be changed directly by the source code. For example, to use NASM instead of YASM change:
 
 ```py
 assembler = "yasm"
