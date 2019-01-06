@@ -8,4 +8,4 @@ Tsuki is a hobby kernel/operating system I started on June 2018, this repository
 
 - [Build script](Build-script)
 - [Dependencies](Dependencies)
-- [External code](External-code)
+- [Third-party code](Third-party-code)
