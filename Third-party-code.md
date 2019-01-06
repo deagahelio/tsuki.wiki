@@ -1,6 +1,6 @@
 <h1 align="center">月</h1>
 
-<h3 align="center">External code</h3>
+<h3 align="center">Third-party code</h3>
 
 Not all code on this repository was written from scratch. This page lists all files and code taken from other sources.
 
