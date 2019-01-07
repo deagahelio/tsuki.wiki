@@ -19,6 +19,7 @@ A list of targets is shown if no arguments are passed to the script. If more tha
 - `iso` - Creates an ISO file using `bin_file` (default `build/tsukios.bin`), leaving it in `build_dir` (default `build`)
 - `all` - Executes `assemble`, `libc`, `kernel`, `link` and `iso` in order
 - `clean` - Deletes BIN and ISO files and every object file
+- `disk` - Creates/formats a QCOW2 1GB disk at `disk_file` (default `build/disk.img`)
 - `qemu` - Starts a i386 QEMU VM using the ISO file
 
 ### Constants
