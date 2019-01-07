@@ -20,7 +20,7 @@ A list of targets is shown if no arguments are passed to the script. If more tha
 - `all` - Executes `assemble`, `libc`, `kernel`, `link` and `iso` in order
 - `clean` - Deletes BIN and ISO files and every object file
 - `disk` - Creates/formats a QCOW2 1GB disk at `disk_file` (default `build/disk.img`)
-- `qemu` - Starts a i386 QEMU VM using the ISO file
+- `qemu` - Executes `disk` if `disk_file` doesn't exist and starts a i386 QEMU VM using the ISO file
 
 ### Constants
 
