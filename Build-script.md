@@ -16,6 +16,7 @@ A list of targets is shown if no arguments are passed to the script. If more tha
 - `libc` - Compiles all `.c` files in `libc_dir` (default `libc`), leaving object files in `obj_dir` (default `obj`)
 - `kernel` - Compiles all `.c` files in `kernel_dir` (default `kernel_dir`), leaving object files in `obj_dir` (default `obj`)
 - `link` - Links all `.o` files in `obj_dir` (default `obj`) using `linker_script` (default `linker.ld`), leaving BIN file in `build_dir` (default `build`)
+- `initrd` - Creates the initrd tarball from files in `initrd_dir` (default `initrd`), leaving it in `iso_dir` (default `iso`)
 - `iso` - Creates an ISO file using `bin_file` (default `build/tsukios.bin`), leaving it in `build_dir` (default `build`)
 - `all` - Executes `assemble`, `libc`, `kernel`, `link` and `iso` in order
 - `clean` - Deletes BIN and ISO files and every object file
